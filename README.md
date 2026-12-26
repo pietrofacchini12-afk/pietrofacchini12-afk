@@ -10,8 +10,6 @@
 [![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pietrofacchini12-afk)
 
-![Profile views](https://komarev.com/ghpvc/?username=pietrofacchini12-afk&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=7aa2f7&style=flat-square)
-
 </div>
 
 ---
