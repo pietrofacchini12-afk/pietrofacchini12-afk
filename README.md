@@ -28,24 +28,12 @@
   <img src="https://skillicons.dev/icons?i=python,html,php,git,github,vscode" alt="Stack" />
 </p>
 
-## 📂 Projetos em destaque
-
-| Projeto | Descrição | Linguagem |
-|---|---|---|
-| [**sitio-sonho-nosso**](https://github.com/pietrofacchini12-afk/sitio-sonho-nosso) | Site em HTML | HTML |
-| [**Organizer**](https://github.com/pietrofacchini12-afk/Organizer) | Organiza arquivos em pastas na seção de download | Python |
-| [**Quicksortes.algorithm**](https://github.com/pietrofacchini12-afk/Quicksortes.algorithm) | Algoritmo Quicksort em Python, com saída em janela | Python |
-| [**app-for-books**](https://github.com/pietrofacchini12-afk/app-for-books) | Aplicativo para livros | TypeScript |
-| [**Dinamic-island-for-pc**](https://github.com/pietrofacchini12-afk/Dinamic-island-for-pc) | Dynamic Island inspirada no iPhone, para PC | — |
-
 ## 📊 Estatísticas
 
 <div align="center">
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pietrofacchini12-afk&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="Stats" />
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pietrofacchini12-afk&layout=compact&theme=tokyonight&hide_border=true" alt="Top langs" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=pietrofacchini12-afk&theme=tokyonight&hide_border=true" alt="Streak" />
 
 </div>
 
