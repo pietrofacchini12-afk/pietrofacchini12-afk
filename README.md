@@ -7,7 +7,6 @@
 [![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
 [![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-[![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 [![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pietrofacchini12-afk)
 
@@ -20,7 +19,7 @@
 ## 🧠 Sobre mim
 
 - 🐍 Foco em **Python** para automação, scripts e algoritmos
-- 🌐 Desenvolvimento web com **HTML**, **CSS** e **PHP**
+- 🌐 Desenvolvimento web com **HTML** e **PHP**
 - 🔭 Explorando projetos com interface e ferramentas úteis no dia a dia
 - 🌱 Sempre estudando arquitetura, lógica e boas práticas
 - 🤝 Aberto a colaborações e troca de ideias
@@ -28,7 +27,7 @@
 ## 🛠️ Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,php,git,github,vscode" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=python,html,php,git,github,vscode" alt="Stack" />
 </p>
 
 ## 📂 Projetos em destaque
